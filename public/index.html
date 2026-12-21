@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d18"><title>NOVA AI</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="authScreen" class="auth-screen">
+ <div class="auth-card"><div class="brand auth-brand"><div class="brand-mark">✦</div><div><b>NOVA</b><small>AI ASSISTANT</small></div></div>
+ <p class="eyebrow">KİŞİSEL ASİSTANIN</p><h1 id="authTitle">Hesabına giriş yap.</h1><p class="auth-sub">Sohbetlerini hesabında sakla.</p>
+ <form id="authForm"><label>E-posta<input id="email" type="email" autocomplete="email" required maxlength="254" placeholder="ornek@mail.com"></label>
+ <label>Şifre<input id="password" type="password" autocomplete="current-password" minlength="8" required maxlength="128" placeholder="En az 8 karakter"></label>
+ <button class="primary auth-submit" id="authSubmit">Giriş yap</button></form>
+ <p class="auth-switch"><span id="switchText">Hesabın yok mu?</span> <button id="switchMode" type="button">Kayıt ol</button></p><p id="authMessage" class="auth-message" role="status"></p>
+ <p class="fine">18 yaş altı kullanıcılar için ödeme ve hesap işlemlerinde ebeveyn/veli desteği gerekir.</p>
+ </div></div>
+<div class="app" id="app" hidden>
+ <aside class="sidebar" id="sidebar"><div class="brand"><div class="brand-mark">✦</div><div><b>NOVA</b><small>AI ASSISTANT</small></div></div>
+ <button class="new-chat" id="newChat">＋ Yeni sohbet</button><div class="side-label">MENÜ</div>
+ <button class="nav active">◈ <span>Sohbet</span></button><button class="nav" id="premiumNav">✧ <span>Premium</span></button><button class="nav" id="settingsNav">⚙ <span>Ayarlar</span></button>
+ <div class="side-bottom"><div class="avatar" id="avatar">N</div><div><b id="accountEmail">Kullanıcı</b><small id="accountPlan">Ücretsiz plan</small></div><button class="logout" id="logout">Çıkış</button></div></aside>
+ <main class="main"><header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div class="crumb">NOVA <span>/</span> Yeni sohbet</div><button class="plan" id="topPremium">✧ Premium'u keşfet</button></header>
+ <section class="chat-area" id="chatArea"><div class="welcome" id="welcome"><div class="orb">✦</div><p class="hello">MERHABA, BEN NOVA</p><h1>Bugün neyi<br><em>keşfediyoruz?</em></h1><p class="sub">Sorularını sor, fikirlerini geliştir, öğren veya üret.<br>Birlikte güzel işler çıkaralım.</p>
+ <div class="suggestions"><button class="suggestion" data-prompt="Bana yeni bir mobil uygulama fikri bul"><span>✧</span><b>Fikir üret</b><small>Yeni bir proje keşfet</small></button><button class="suggestion" data-prompt="Bir konuyu kolayca öğrenmeme yardım et"><span>◉</span><b>Bir şey öğren</b><small>Karmaşık konuları sadeleştir</small></button><button class="suggestion" data-prompt="Bugün için verimli bir plan hazırla"><span>▦</span><b>Plan oluştur</b><small>Gününü düzenle</small></button></div></div><div class="messages" id="messages"></div></section>
+ <footer class="composer-wrap"><form class="composer" id="chatForm"><textarea id="messageInput" rows="1" maxlength="4000" placeholder="NOVA'ya bir şey sor..." aria-label="Mesajın"></textarea><button class="send" type="submit">↑</button></form><p class="disclaimer">NOVA bazen hata yapabilir. Önemli bilgileri kontrol et.</p></footer></main></div>
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal"><button class="close" id="closeModal">×</button><div class="modal-icon">✧</div><p class="eyebrow">NOVA PLUS</p><h2>Daha fazlasını<br><em>keşfet.</em></h2><p class="modal-copy">Daha geniş kullanım ve gelişmiş özellikler.</p><div class="benefit">✓ Daha yüksek kullanım kapasitesi</div><div class="benefit">✓ Gelişmiş yapay zekâ özellikleri</div><div class="benefit">✓ Otomatik yenileme yok, her ay manuel ödeme</div><div class="price">Fiyat daha sonra belirlenecek</div><button class="primary" id="laterBtn">Premium yakında</button><p class="fine">Ödeme henüz etkin değil. Bu ekrandan ücret alınmaz.</p></section></div>
+<script src="app.js"></script></body></html>
